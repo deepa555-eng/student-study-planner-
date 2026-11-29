@@ -1,0 +1,137 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f1ff;
+  color: #292344;
+}
+
+header {
+  background: #7563c7;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+.container {
+  max-width: 750px;
+  margin: 35px auto;
+  padding: 20px;
+}
+
+.welcome, .planner {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px #00000010;
+}
+
+.welcome p {
+  margin-top: 10px;
+  color: #777;
+}
+
+.planner h2 {
+  margin-bottom: 20px;
+}
+
+.task-input {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  background: #7563c7;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #5946a7;
+}
+
+#taskList {
+  list-style: none;
+  margin-top: 20px;
+}
+
+#taskList li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #f4f1ff;
+  padding: 13px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+#taskList li span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+#taskList li.completed span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+#taskList li button {
+  padding: 7px 10px;
+  background: #e45c69;
+}
+
+.progress {
+  margin-top: 30px;
+}
+
+.progress-bg {
+  background: #e5e0f5;
+  height: 12px;
+  border-radius: 20px;
+  margin: 15px 0;
+  overflow: hidden;
+}
+
+#progressBar {
+  background: #7563c7;
+  width: 0%;
+  height: 100%;
+  transition: width 0.3s;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #777;
+}
+
+@media (max-width: 500px) {
+  .task-input {
+    flex-direction: column;
+  }
+
+  .container {
+    margin: 15px auto;
+  }
+}
